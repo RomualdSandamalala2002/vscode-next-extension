@@ -31,3 +31,9 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 ### Changes
 
 - Clear some unused methods in `TreeItem` element
+
+## [0.1.2]
+
+### Changes
+
+- Change the license from GPL to MIT

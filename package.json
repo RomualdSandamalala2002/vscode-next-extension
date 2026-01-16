@@ -7,6 +7,10 @@
         "vscode": "^1.80.0"
     },
     "publisher": "Romuald Rodolphe",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/RomualdSandamalala2002/vscode-next-extension"
+    },
     "categories": [
         "Other"
     ],
