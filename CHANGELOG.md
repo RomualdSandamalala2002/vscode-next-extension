@@ -37,3 +37,16 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 ### Changes
 
 - Change the license from GPL to MIT
+
+## [0.1.3]
+
+### Added
+
+- Extension icon for the VS Code Marketplace
+- Preview images (screenshots) in README showing Overview, Route view, and API Route view panels
+
+### Changes
+
+- Update README with installation and feature information
+- Update version to 0.1.3 in package.json
+- Update dependencies (js-yaml from 4.1.0 to 4.1.1)

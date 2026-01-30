@@ -46,9 +46,8 @@ Check the Output panel for debug logs and extension activity.
 
 ## Installation
 
-Currently, this extension is **not yet published** on any marketplace (e.g., [VS Code Marketplace](https://marketplace.visualstudio.com/) or [Open VSX](https://open-vsx.org/)).
 
-You can still install it manually by generating a `.vsix` package:
+You can still install it by generating a `.vsix` package:
 
 ```bash
 # Clone the repository
@@ -106,7 +105,7 @@ The following features and improvements are planned for future releases of this 
   * Provide example projects demonstrating all features.
 
 * **Marketplace Publication**
-  * Package and publish the extension to the [VS Code Marketplace](https://marketplace.visualstudio.com/) and [Open VSX](https://open-vsx.org/).
+  * Package and publish the extension to the [VS Code Marketplace](https://marketplace.visualstudio.com/) and [Open VSX](https://open-vsx.org/). (Almost done)
 
 * **Community Feedback & Contributions**
   * Encourage user feedback to prioritize features.

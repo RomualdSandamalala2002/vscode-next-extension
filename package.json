@@ -14,6 +14,7 @@
     "categories": [
         "Other"
     ],
+    "icon": "media/nextjs-icon-dark-background.png",
     "activationEvents": [],
     "main": "./dist/extension.js",
     "contributes": {
