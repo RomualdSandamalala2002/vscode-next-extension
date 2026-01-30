@@ -2,11 +2,11 @@
     "name": "nextjs-extension",
     "displayName": "Unofficial Next.js extension",
     "description": "An extension for Next.js",
-    "version": "0.1.2",
+    "version": "0.1.3.1",
     "engines": {
         "vscode": "^1.80.0"
     },
-    "publisher": "Romuald Rodolphe",
+    "publisher": "rxaj-rxaj",
     "repository": {
         "type": "git",
         "url": "https://github.com/RomualdSandamalala2002/vscode-next-extension"

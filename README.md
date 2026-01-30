@@ -9,6 +9,20 @@ It aims to be a **Swiss Army knife** for managing Next.js project structure, con
 ## Key Features
 
 * **Next.js Route Discovery:** Automatically display all detected application routes and API endpoints within your project (supporting both the `src` and `app` directories).
+
+<div style="text-align: center;">
+    <img src="media/overview-image.png" alt="Overview panel" />
+    <b><p>Overview panel</p></b>
+</div>
+<div style="text-align: center;">
+    <img src="media/route-image.png" alt="Route view panel" />
+    <b><p>Route view panel</p></b>
+</div>
+<div style="text-align: center;">
+    <img src="media/api-route-image.png" alt="API Route view panel" />
+    <b><p>API Route view panel</p></b>
+</div>
+
 * **Project Structure Analysis:** Accurately detect and report the architectural style of your Next.js project, distinguishing between the **App Router** and **Pages Router** paradigms.
 * **Dependency Version Reporting:** Easily access and display the current versions of key dependencies, specifically **Next.js** and **React**.
 * **On-the-Fly File Navigation:** Active development to enable quick navigation and direct opening of page files from within the assistant interface.
@@ -29,7 +43,6 @@ cd vscode-next-extension
 
     * Launch VS Code and open the cloned folder.
 
-
 3. **Run the extension**
 
     * Go to the Run and Debug panel (Ctrl+Shift+D / Cmd+Shift+D on macOS).
@@ -46,8 +59,7 @@ Check the Output panel for debug logs and extension activity.
 
 ## Installation
 
-
-You can still install it by generating a `.vsix` package:
+You can install it by generating a `.vsix` package:
 
 ```bash
 # Clone the repository
