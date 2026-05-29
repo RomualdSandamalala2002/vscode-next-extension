@@ -4,6 +4,7 @@ import * as vscode from "vscode";
 import NextJsOverview from "./view/NextJsOverview";
 import NextJsRouteView from "./view/NextJsRoute";
 import NextJsApiRouteView from "./view/NextJsApiRoute";
+import NextJsProxyView from "./view/NextJsProxyView";
 
 // This method is called when your extension is activated
 // Your extension is activated the very first time the command is executed
@@ -22,6 +23,7 @@ export function activate(context: vscode.ExtensionContext) {
 	// Initialize the views of the routes
     const nextJsRouteView = new NextJsRouteView(rootPath as string);
     const nextJsApiRouteView = new NextJsApiRouteView(rootPath as string);
+    const nextJsProxyView = new NextJsProxyView(rootPath as string);
     
     // Inject the package view into the windows
     vscode.window.createTreeView("nextjs-overview", {
@@ -36,6 +38,10 @@ export function activate(context: vscode.ExtensionContext) {
         treeDataProvider: nextJsApiRouteView,
     });
 
+    vscode.window.createTreeView("nextjs-proxy", {
+        treeDataProvider: nextJsProxyView,
+    });
+
     // Use the console to output diagnostic information (console.log) and errors (console.error)
     // This line of code will only be executed once when your extension is activated
     console.log("Next.js extension is activated");
@@ -48,6 +54,7 @@ export function activate(context: vscode.ExtensionContext) {
 		"nextjs.refresh-workspace",()=>{
 			nextJsRouteView.refresh();
             nextJsApiRouteView.refresh();
+            nextJsProxyView.refresh();
 		}
 	);
 

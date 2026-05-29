@@ -50,3 +50,32 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 - Update README with installation and feature information
 - Update version to 0.1.3 in package.json
 - Update dependencies (js-yaml from 4.1.0 to 4.1.1)
+
+## [0.1.4-alpha]
+
+### Added
+
+- **Proxy Detection Panel**: New "Proxy" view in activity bar to detect Next.js proxy configuration
+- Proxy status detection showing:
+  - Middleware file detection (version-aware: `proxy.ts` for Next.js 16+, `middleware.ts` for 12.2-15.x)
+  - next.config file presence
+  - Rewrites and redirects configuration detection
+
+### Changes
+
+- Version bumped to 0.1.4-alpha
+- Removed obsolete `PackageJsonProvider.ts` and `RouteTreeProvider.ts` files
+
+### Security
+
+- Updated all dev dependencies for security patches:
+  - webpack 5.101.3 → 5.107.2
+  - http-proxy-agent 4.0.1 → 7.0.2
+  - https-proxy-agent 5.0.1 → 7.0.6
+  - agent-base 6 → 7.1.4
+  - @vscode/test-electron 2.3.3 → 2.5.2
+  - acorn 8.15.0 → 8.16.0
+  - browserslist 4.26.2 → 4.28.2
+  - terser 5.44.0 → 5.48.0
+  - semver 7.5.4 → 7.8.1
+  - And various other transitive dependencies
